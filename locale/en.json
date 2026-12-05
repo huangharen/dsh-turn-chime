@@ -1,0 +1,6 @@
+{
+	"meta": {
+		"title": "Turn Chime",
+		"description": "Plays a short sound when a task finishes, so you can look away while it runs. Pick the sound under Settings → Chime."
+	}
+}

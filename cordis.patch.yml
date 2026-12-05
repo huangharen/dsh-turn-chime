@@ -1,0 +1,4 @@
+# Turn chime: one Host entry that plays the picked sound when a Turn ends.
+- insert:
+    - id: dsh-turn-chime
+      name: 'dsh-turn-chime'

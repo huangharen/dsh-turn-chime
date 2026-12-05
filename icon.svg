@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Turn chime">
+	<rect width="64" height="64" rx="14" fill="none"/>
+	<path d="M20 44V27a12 12 0 0 1 24 0v17" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+	<path d="M14 44h36" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+	<path d="M32 44v6" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+	<circle cx="32" cy="53.5" r="2.6" fill="currentColor"/>
+	<path d="M50 20a13 13 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" opacity="0.75"/>
+	<path d="M55 15a20 20 0 0 1 0 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" opacity="0.45"/>
+</svg>
